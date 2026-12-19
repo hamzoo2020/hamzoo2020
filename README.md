@@ -29,11 +29,6 @@ Together with my team, I developed **ParcelMajstor**, an agricultural monitoring
 
 The hackathon gave me the opportunity to apply my technical knowledge to an interdisciplinary challenge, collaborate under a tight deadline, and contribute to a working prototype designed around a real-world problem.
 
-### 🎓 Academic achievements
-
-- University scholarship recipient
-- Specialized Informatics Program — Gymnasium “Jovan Jovanović Zmaj”, Novi Sad
-
 ---
 
 ## 🚀 Featured projects
@@ -67,7 +62,6 @@ The project explores how intelligent decision-making can be implemented through 
 - Minimax algorithm and alpha-beta pruning.
 - Zobrist hashing for efficient representation of game states.
 - N-ary tree structures for game-state exploration.
-- Object-oriented modeling of game rules and entities.
 
 **Technologies:** Python · Game AI · Algorithms · OOP
 
@@ -80,7 +74,6 @@ A Python application that models a social network as a directed graph and explor
 **Key features:**
 - Iterative PageRank for ranking influential users.
 - Personalized recommendations combining graph-based rankings with cosine or cosine similarity.
-- Breadth-first search (BFS) for exploring user connections.
 - Trie-based username autocomplete and an inverted index for searching user biographies.
 - Levenshtein distance for suggesting corrections to misspelled usernames.
 
@@ -115,15 +108,6 @@ A Python application that models a social network as a directed graph and explor
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📚 What I'm working towards
-
-- Deepening my understanding of advanced algorithms and computational problem-solving.
-- Building more complex software systems with a focus on efficiency and maintainability.
-- Exploring backend development, cloud technologies and applied AI.
-- Participating in programming competitions, hackathons, and collaborative engineering projects.
 
 ---
 
