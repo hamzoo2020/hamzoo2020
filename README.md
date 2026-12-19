@@ -1,12 +1,7 @@
-<h1 align="center">Hi, I'm Alexandar! 👋</h1>
+<h1 align="center">Hi, I'm Aleksandar! 👋</h1>
 
 <p align="center">
   <strong>Software Engineering Student · Algorithm Enthusiast · Hackathon Participant</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/University_of_Novi_Sad-FTN-1F4E79?style=flat-square" alt="Faculty of Technical Sciences" />
-  <img src="https://img.shields.io/badge/DESCON_10-3rd_Place-CD7F32?style=flat-square" alt="DESCON 10 third place" />
 </p>
 
 <!-- Add your LinkedIn and other profile links here if desired. -->
@@ -40,10 +35,6 @@ The hackathon gave me the opportunity to apply my technical knowledge to an inte
 
 - University scholarship recipient
 - Specialized Informatics Program — Gymnasium “Jovan Jovanović Zmaj”, Novi Sad
-
-### 💡 Competitive programming
-
-I regularly practice algorithmic problem-solving through platforms such as LeetCode, Codeforces and Petlja, with an emphasis on complexity analysis, dynamic programming, graph algorithms, greedy strategies and efficient data structures.
 
 ---
 
