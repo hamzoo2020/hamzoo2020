@@ -14,10 +14,8 @@ I'm particularly passionate about algorithms, data structures, and mathematics. 
 
 My interests range from competitive programming and algorithm design to low-level programming, AI development, numerical computing, and scalable software systems. I enjoy understanding how software works under the hood and using that knowledge to build efficient solutions to real-world problems. I also value teamwork, learning new technologies, and developing practical applications through hackathons and university projects.
 
-- 🎓 **Education:** BSc in Software Engineering, University of Novi Sad
-- 🧩 **Core interests:** Algorithms, data structures, low-level programming and object-oriented programming
+- 🧩 **Core interests:** Algorithms, data structures, low-level programming and object-oriented programming and AI development
 - 📐 **Mathematics:** Discrete mathematics, mathematical analysis and algebra
-- 🤖 **Exploring:** AI development, numerical methods and backend engineering
 - 🌍 **Motivation:** Building practical software solutions to real-world problems
 - 📍 **Based in:** Novi Sad, Serbia
 
@@ -53,9 +51,7 @@ The application brings together several independent data sources and presents th
 - Sentinel-2 imagery analysis using NDVI and NDRE vegetation indices to explore vegetation conditions over time.
 - Integration of weather forecasts and soil data to support parcel-specific agricultural insights.
 - AI-powered agricultural assistant with access to parcel-specific analytical tools.
-- Experimental crop suitability screening and seasonal rainfall outlooks.
 - Computer vision-based insect counting on yellow sticky traps, using YOLO.
-- Parcel calendar and inspection history.
 
 **Technologies:** Python · FastAPI · JavaScript · Sentinel-2 · Groq · YOLO · Open-Meteo · SoilGrids
 
@@ -77,41 +73,13 @@ The project explores how intelligent decision-making can be implemented through 
 
 [View repository →](https://github.com/hamzoo2020/heros-checkers)
 
-### 🚗 Rent a Car Service — Desktop Application
-
-A Java desktop application for managing a car rental service, designed around multiple user roles and everyday business operations.
-
-The application focuses on maintainable object-oriented design, role-specific functionality and persistent management of business data.
-
-**Key features:**
-- Role-based functionality for administrators, managers and customers.
-- CRUD operations for application entities.
-- CSV-based data persistence.
-- Graphical user interface developed with Java Swing.
-
-**Technologies:** Java · Swing · OOP · CSV
-
-[View repository →](https://github.com/hamzoo2020/rent-a-car-oop1)
-
-### 🪐 Solar System Simulator — Numerical Computing
-
-**Collaborative project**
-
-A Python project exploring the numerical simulation of planetary motion through gravitational interactions. The project combines mathematical modeling with software engineering, focusing on the N-body problem and numerical integration.
-
-**Areas of exploration:** Gravitational modeling · Ordinary differential equations · Numerical integration · Scientific computing
-
-**Technologies:** Python · Numerical Methods
-
-[View team repository →](https://github.com/hamzoo2020/solar-system-simulator)
-
 ### 🌐 Social Network Simulator — Graph Algorithms & Recommendations
 
 A Python application that models a social network as a directed graph and explores the algorithms behind user discovery, influence ranking, and personalized recommendations.
 
 **Key features:**
 - Iterative PageRank for ranking influential users.
-- Personalized recommendations combining graph-based rankings with cosine or Jaccard similarity.
+- Personalized recommendations combining graph-based rankings with cosine or cosine similarity.
 - Breadth-first search (BFS) for exploring user connections.
 - Trie-based username autocomplete and an inverted index for searching user biographies.
 - Levenshtein distance for suggesting corrections to misspelled usernames.
@@ -148,10 +116,6 @@ A Python application that models a social network as a directed graph and explor
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**Computer science fundamentals**
-
-Algorithms & Data Structures · Object-Oriented Programming · Complexity Analysis · Database Fundamentals · Probability & Statistics · Numerical Methods
-
 ---
 
 ## 📚 What I'm working towards
@@ -160,7 +124,6 @@ Algorithms & Data Structures · Object-Oriented Programming · Complexity Analys
 - Building more complex software systems with a focus on efficiency and maintainability.
 - Exploring backend development, cloud technologies and applied AI.
 - Participating in programming competitions, hackathons, and collaborative engineering projects.
-- Looking for software engineering internship opportunities where I can apply my skills, learn from experienced engineers and contribute to meaningful projects.
 
 ---
 
