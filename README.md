@@ -58,26 +58,11 @@ A Python-based checkers project combining object-oriented design with classical 
 
 The project explores how intelligent decision-making can be implemented through systematic evaluation of possible moves and efficient search-space reduction.
 
-**Key concepts:**
-- Minimax algorithm and alpha-beta pruning.
-- Zobrist hashing for efficient representation of game states.
-- N-ary tree structures for game-state exploration.
-
-**Technologies:** Python · Game AI · Algorithms · OOP
-
 [View repository →](https://github.com/hamzoo2020/heros-checkers)
 
 ### 🌐 Social Network Simulator — Graph Algorithms & Recommendations
 
 A Python application that models a social network as a directed graph and explores the algorithms behind user discovery, influence ranking, and personalized recommendations.
-
-**Key features:**
-- Iterative PageRank for ranking influential users.
-- Personalized recommendations combining graph-based rankings with cosine or cosine similarity.
-- Trie-based username autocomplete and an inverted index for searching user biographies.
-- Levenshtein distance for suggesting corrections to misspelled usernames.
-
-**Technologies:** Python · Graph Algorithms · PageRank · Trie · Recommendation Systems
 
 [View repository →](https://github.com/hamzoo2020/social-network-simulator)
 
