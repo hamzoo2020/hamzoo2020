@@ -14,7 +14,7 @@ I'm particularly passionate about algorithms, data structures, and mathematics. 
 
 My interests range from competitive programming and algorithm design to low-level programming, AI development, numerical computing, and scalable software systems. I enjoy understanding how software works under the hood and using that knowledge to build efficient solutions to real-world problems. I also value teamwork, learning new technologies, and developing practical applications through hackathons and university projects.
 
-- 🧩 **Core interests:** Algorithms, data structures, low-level programming and object-oriented programming and AI development
+- 🧩 **Core interests:** Algorithms, data structures, low-level programming, object-oriented programming and AI development
 - 📐 **Mathematics:** Discrete mathematics, mathematical analysis and algebra
 - 🌍 **Motivation:** Building practical software solutions to real-world problems
 - 📍 **Based in:** Novi Sad, Serbia
