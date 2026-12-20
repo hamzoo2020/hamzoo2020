@@ -25,9 +25,7 @@ My interests range from competitive programming and algorithm design to low-leve
 
 ### 🥉 3rd Place — DESCON 10: Space4Earth (2026)
 
-Together with my team, I developed **ParcelMajstor**, an agricultural monitoring platform combining satellite imagery, public geospatial data and AI-assisted decision support. Our project won third place at DESCON 10 in Belgrade.
-
-The hackathon gave me the opportunity to apply my technical knowledge to an interdisciplinary challenge, collaborate under a tight deadline, and contribute to a working prototype designed around a real-world problem.
+Together with my team, I developed **ParcelMajstor**, an agricultural monitoring platform combining satellite imagery, public geospatial data and AI-assisted decision support. Our project won third place at DESCON 10. The hackathon gave me the opportunity to apply my technical knowledge to an interdisciplinary challenge, collaborate under a tight deadline, and contribute to a working prototype designed around a real-world problem.
 
 ---
 
